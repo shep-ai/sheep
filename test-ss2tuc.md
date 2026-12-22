@@ -1,3 +1,3 @@
-# The Art of Fermentation
+# Markdown Files as Documentation
 
-Fermentation is a fascinating biochemical process where microorganisms break down sugars and other organic compounds, producing various products like alcohol, acids, and gases. This ancient technique has been used for thousands of years to preserve foods, create beverages, and enhance nutritional value. From sauerkraut and kimchi to beer and cheese, fermentation remains a cornerstone of culinary tradition and modern food science.
+Markdown files are a simple and effective way to document code, features, and processes. They use plain text with minimal formatting, making them easy to read both in source form and when rendered. Markdown supports headers, lists, code blocks, and links, providing enough structure for most documentation needs.
